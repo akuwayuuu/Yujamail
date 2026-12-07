@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary SEO Tags -->
+    <title>Email Sementara Gratis - Temporary Email Indonesia | Terima Email Tanpa Daftar</title>
+    <meta name="description"
+        content="Email sementara gratis Indonesia. Buat email temporary instant tanpa registrasi. Terima email verifikasi, testing, dan lindungi privasi Anda. Gratis selamanya!">
+    <meta name="keywords"
+        content="email sementara, temporary email, temp mail, email gratis, disposable email, email verifikasi, fake email, email indonesia">
+    <meta name="author" content="YujaMail">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yujamail.biz.id/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yujamail.biz.id/">
+    <meta property="og:title" content="Email Sementara Gratis - Temporary Email Indonesia">
+    <meta property="og:description"
+        content="Buat email temporary instant tanpa registrasi. Terima email verifikasi, testing, dan lindungi privasi Anda. Gratis selamanya!">
+    <meta property="og:image" content="https://yujamail.biz.id/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yujamail.biz.id/">
+    <meta property="twitter:title" content="Email Sementara Gratis - Temporary Email Indonesia">
+    <meta property="twitter:description"
+        content="Buat email temporary instant tanpa registrasi. Terima email verifikasi dan lindungi privasi Anda.">
+    <meta property="twitter:image" content="https://yujamail.biz.id/og-image.jpg">
+
+    <!-- Structured Data / JSON-LD for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "YujaMail - Email Sementara",
+      "url": "https://yujamail.biz.id",
+      "description": "Layanan email sementara gratis untuk terima email verifikasi dan testing tanpa registrasi",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "IDR"
+      },
+      "featureList": [
+        "Email sementara gratis",
+        "Tidak perlu registrasi",
+        "Custom domain support",
+        "API untuk developer",
+        "Real-time email delivery"
+      ]
+    }
+    </script>
+
+    <!-- UI styled with a self-hosted design system (no Tailwind runtime) -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+      :root{
+        /* ice-blue ramp on a white base */
+        --blue-50:#EAF4FC; --blue-100:#D2E7F8; --blue-200:#A9D1F0; --blue-300:#7BB8E6;
+        --blue-400:#4E9DD9; --blue-500:#2C82C7; --blue-600:#1A68AE; --blue-700:#13518A; --blue-800:#0D3C68;
+        --ink:#101C27; --body:#374B5B; --muted:#64798C; --faint:#9AADBD;
+        --border:#DCE6EF; --border-strong:#C3D4E2; --bg:#F3F7FB; --card:#FFFFFF;
+        --ok:#2E7D5B; --ok-bg:#E3F3EC; --warn:#AD7A14; --warn-bg:#FAF0D9; --danger:#B93D3D; --danger-bg:#FAE4E3;
+        --r-lg:20px; --r:12px; --r-sm:9px;
+        --sh-sm:0 1px 2px rgba(16,40,64,.06), 0 1px 2px rgba(16,40,64,.04);
+        --sh:0 10px 26px -14px rgba(16,40,64,.22);
+        --sh-blue:0 8px 18px -8px rgba(26,104,174,.4);
+        --ring:0 0 0 3px rgba(26,104,174,.18);
+      }
+      *{box-sizing:border-box}
+      html,body{margin:0;padding:0;overflow-x:hidden}
+      body{
+        font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+        background:
+          radial-gradient(1000px 420px at 82% -180px, #D6E9FA 0%, rgba(214,233,250,0) 62%),
+          var(--bg);
+        color:var(--body); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+        min-height:100vh; line-height:1.5;
+      }
+      h1,h2,h3,.brand-name,.otp-code{font-family:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;letter-spacing:-.01em}
+      .hidden{display:none!important}
+      a{color:var(--blue-700);text-decoration:none}
+      button{font-family:inherit}
+      ::selection{background:var(--blue-100)}
+      /* Accessibility: visible keyboard focus on every operable control */
+      a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,.mail-row:focus-visible,.seg-btn:focus-visible{
+        outline:none;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue-500);border-radius:10px}
+      @media (prefers-reduced-motion: reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+      .wrap{max-width:860px;margin:0 auto;padding:22px 18px 28px;min-height:100vh;display:flex;flex-direction:column}
+      @media(min-width:640px){.wrap{padding:40px 24px 32px}}
+
+      .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+      .brand{display:flex;align-items:center;gap:10px;min-width:0}
+      .brand-mark{width:38px;height:38px;border-radius:11px;background:var(--blue-600);
+        display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+      .brand-mark svg{width:20px;height:20px;color:#fff}
+      .brand-name{font-weight:800;font-size:17px;color:var(--ink);letter-spacing:-.02em}
+      .brand-name span{color:var(--blue-600)}
+      .seg{display:inline-flex;background:#fff;border:1px solid var(--border);border-radius:10px;padding:3px}
+      .seg-btn{border:0;background:transparent;color:var(--muted);font-weight:600;font-size:13px;padding:6px 11px;border-radius:7px;cursor:pointer;transition:.15s}
+      .seg-btn.active{background:var(--blue-600);color:#fff}
+      .seg-btn:not(.active):hover{color:var(--ink)}
+
+      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+      .card{background:var(--card);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--sh);padding:20px;position:relative}
+      @media(min-width:640px){.card{padding:28px 30px}}
+      .label{font-size:13px;font-weight:600;color:var(--blue-700);margin:0 0 9px}
+
+      .addr{display:flex;align-items:center;gap:10px;background:#EFF6FB;border:1.5px solid var(--border-strong);border-radius:var(--r);padding:11px 11px 11px 14px;transition:.15s}
+      .addr:focus-within{border-color:var(--blue-400);box-shadow:var(--ring)}
+      .addr .mail-ico{width:20px;height:20px;color:var(--blue-600);flex:0 0 auto}
+      .addr input{flex:1;min-width:0;border:0;background:transparent;font-size:16px;font-weight:700;color:var(--ink);outline:0;text-overflow:ellipsis}
+      @media(min-width:640px){.addr input{font-size:18px}}
+      .icon-btn{flex:0 0 auto;width:42px;height:42px;border:0;border-radius:var(--r-sm);background:var(--blue-600);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.15s;box-shadow:var(--sh-blue)}
+      .icon-btn:hover{background:var(--blue-700)}
+      .icon-btn:active{transform:scale(.95)}
+      .icon-btn.is-copied{background:var(--ok);box-shadow:none}
+      .icon-btn svg{width:18px;height:18px}
+
+      .chip{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600;margin-top:13px}
+      .chip svg{width:15px;height:15px;flex:0 0 auto}
+      .chip.ok{background:var(--ok-bg);color:var(--ok)}
+      .chip.warn{background:var(--warn-bg);color:var(--warn)}
+      .chip.bad{background:var(--danger-bg);color:var(--danger)}
+      .chip .spin{animation:spin 1s linear infinite}
+
+      .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+      .actions > .btn-primary{grid-column:1 / -1}
+      @media(min-width:520px){
+        .actions{grid-template-columns:1.2fr 1fr 1fr}
+        .actions > .btn-primary{grid-column:auto}
+      }
+      @media(max-width:360px){.actions .btn{padding:11px 10px;font-size:13.5px}}
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--r);padding:12px 16px;font-size:14.5px;font-weight:700;cursor:pointer;border:1.5px solid transparent;transition:.15s;white-space:nowrap}
+      .btn svg{width:18px;height:18px}
+      .btn:active{transform:scale(.97)}
+      .btn-primary{background:var(--blue-600);color:#fff;box-shadow:var(--sh-blue)}
+      .btn-primary:hover{background:var(--blue-700)}
+      .btn-ghost{background:#fff;color:var(--body);border-color:var(--border-strong)}
+      .btn-ghost:hover{background:#E7F1FA;border-color:var(--blue-300);color:var(--blue-700)}
+      .btn-soft{background:var(--blue-50);color:var(--blue-700);border-color:var(--blue-100)}
+      .btn-soft:hover{background:var(--blue-100)}
+      .btn-block{width:100%}
+      .btn-sm{padding:8px 12px;font-size:13px;border-radius:var(--r-sm)}
+      .btn[disabled]{opacity:.6;cursor:not-allowed}
+      /* Mode switch tabs (Temp Email / Outlook Reader) */
+      .tabs{display:flex;gap:4px;background:#E3ECF4;border:1px solid var(--border);border-radius:12px;padding:4px;margin:0 auto 20px;width:fit-content;max-width:100%}
+      .tab{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:13.5px;padding:9px 18px;border-radius:9px;cursor:pointer;transition:.15s;white-space:nowrap}
+      .tab.active{background:var(--blue-600);color:#fff;box-shadow:var(--sh-blue)}
+      .tab:not(.active):hover{color:var(--ink)}
+      @media(max-width:519px){
+        .tabs{width:100%;margin-bottom:16px;padding:3px}
+        .tab{flex:1 1 0;min-width:0;font-size:12px;padding:8px 10px;border-radius:8px}
+      }
+      .reader-hint{font-size:13px;color:var(--muted);margin:0 0 10px;text-align:center}
+      .reader-hint code{background:#E3ECF4;border:1px solid var(--border);border-radius:6px;padding:1px 6px;font-size:12px;color:var(--blue-700)}
+
+      .inbox-head{display:flex;align-items:center;justify-content:space-between;margin:28px 2px 13px}
+      .inbox-head h2{font-size:17px;font-weight:800;color:var(--ink);margin:0;letter-spacing:-.01em}
+      .inbox-head .count{color:var(--faint);font-weight:600;font-size:14px;margin-left:5px}
+      .link-btn{border:0;background:transparent;color:var(--blue-600);font-weight:600;font-size:13.5px;cursor:pointer}
+      .link-btn:hover{color:var(--blue-700);text-decoration:underline}
+      .list{display:flex;flex-direction:column;gap:10px}
+
+      .mail{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:box-shadow .15s,border-color .15s}
+      .mail:hover{box-shadow:var(--sh-sm);border-color:var(--border-strong)}
+      .mail.open{border-color:var(--blue-200);box-shadow:var(--sh)}
+      .mail-row{display:flex;align-items:center;gap:13px;width:100%;text-align:left;border:0;background:transparent;padding:13px 16px;cursor:pointer}
+      .mail-row:hover{background:#EFF6FB}
+      .avatar{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:var(--blue-100);color:var(--blue-700);font-weight:800;font-size:15.5px;display:flex;align-items:center;justify-content:center}
+      .mail.unread .avatar{background:var(--blue-600);color:#fff}
+      .mail-main{min-width:0;flex:1}
+      .mail-sender{display:flex;align-items:center;gap:7px;min-width:0;font-weight:700;color:var(--ink);font-size:14.5px}
+      .mail-sender span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .udot{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:var(--blue-600)}
+      .mail-subject{display:block;color:var(--body);font-size:13.5px;font-weight:600;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .mail-preview{display:block;color:var(--muted);font-size:13px;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .mail-side{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px;padding-left:4px}
+      .mail-time{color:var(--faint);font-size:12px;font-weight:600;white-space:nowrap}
+      .chev{width:18px;height:18px;color:var(--faint);transition:transform .2s}
+      .mail.open .chev{transform:rotate(180deg)}
+      .email-content{display:none;border-top:1px solid var(--border)}
+      .mail.open .email-content{display:block}
+      .mail-meta{padding:12px 14px 0;font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .mail-meta b{color:var(--body);font-weight:600}
+      .mail-frame{width:100%;border:0;background:#fff;display:block}
+      .mail-body-pad{padding:6px 8px 10px;max-width:640px;margin-inline:auto}
+
+      .state{text-align:center;padding:44px 20px;color:var(--muted)}
+      .state svg{width:46px;height:46px;margin:0 auto 12px;color:var(--faint);display:block}
+      .state p{margin:0;font-weight:600;font-size:14px}
+      .state.locked svg{color:var(--blue-300)}
+      .spinner{width:30px;height:30px;border:3px solid var(--blue-100);border-top-color:var(--blue-600);border-radius:50%;margin:0 auto;animation:spin .8s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .animate-spin{animation:spin 1s linear infinite}
+
+      #outlookReaderContent{max-width:680px;margin:0 auto}
+      .ta{width:100%;border:1.5px solid var(--border-strong);border-radius:var(--r);padding:12px 14px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);outline:0;resize:vertical;background:#EFF6FB}
+      .ta:focus{border-color:var(--blue-300);box-shadow:var(--ring)}
+      .reader-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:14px 0 12px}
+      .reader-bar .who{font-size:13.5px;font-weight:700;color:var(--ink);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .otp-box{border:1px solid var(--ok);background:var(--ok-bg);border-radius:var(--r);padding:12px;text-align:center;margin-bottom:12px}
+      .otp-box .otp-label{font-size:11.5px;color:var(--ok);font-weight:600}
+      .otp-code{font-size:26px;font-weight:800;letter-spacing:.3em;color:#2E7D5B}
+      .reader-list{display:flex;flex-direction:column;gap:10px}
+
+      .overlay{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(16,40,64,.5);backdrop-filter:blur(3px)}
+      .modal{background:#fff;border-radius:var(--r-lg);box-shadow:0 30px 60px -20px rgba(16,40,64,.4);width:100%;max-width:440px;padding:24px;animation:pop .18s ease}
+      @keyframes pop{from{transform:translateY(8px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+      .modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+      .modal-head h2{font-size:19px;font-weight:800;color:var(--ink);margin:0}
+      .x{border:0;background:#E3ECF4;color:var(--muted);width:32px;height:32px;border-radius:9px;font-size:18px;cursor:pointer;line-height:1}
+      .x:hover{background:#CFDFEC;color:var(--ink)}
+      .field-label{display:block;font-size:13px;font-weight:600;color:var(--body);margin-bottom:7px}
+      .input{width:100%;border:1.5px solid var(--border-strong);border-radius:var(--r);padding:12px 14px;font-size:14.5px;color:var(--ink);outline:0;background:#EFF6FB}
+      .input:focus{border-color:var(--blue-300);box-shadow:var(--ring)}
+      .hint{font-size:12px;color:var(--muted);margin:7px 0 0}
+      .alert{border-radius:var(--r-sm);padding:9px 12px;font-size:13px;margin-top:4px}
+      .alert.err{background:var(--danger-bg);color:var(--danger);border:1px solid #f5c2c7}
+      .readonly-box{background:#E7F1FA;border:1px solid var(--border);border-radius:var(--r-sm);padding:10px 12px;font-size:13px;color:var(--body)}
+
+      .toast{position:fixed;top:18px;left:50%;transform:translate(-50%,-18px);z-index:90;background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;box-shadow:0 14px 30px -10px rgba(16,40,64,.4);font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;transition:.28s;display:flex;align-items:center;gap:8px}
+      .toast.show{opacity:1;transform:translate(-50%,0)}
+      .toast.ok{background:var(--ok)}
+
+      .foot{margin-top:auto;padding-top:56px;text-align:center}
+      .foot-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;font-size:13.5px}
+      .foot-links a{color:var(--muted);font-weight:500}
+      .foot-links a:hover{color:var(--blue-600)}
+      .foot-sep{color:#C3D4E2}
+      .foot-copy{color:var(--faint);font-size:12.5px;margin-top:12px}
+      #annPopupMessage a{color:var(--blue-700);text-decoration:underline}
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Announcement popup -->
+    <div id="announcementOverlay" class="overlay hidden">
+        <div class="modal" style="max-width:520px;padding:0;overflow:hidden;position:relative">
+            <button id="closeAnnBtn" class="x" style="position:absolute;top:14px;right:14px;z-index:2">&times;</button>
+            <img id="annPopupImg" src="" alt="" class="hidden" style="width:100%;display:block">
+            <div style="padding:22px">
+                <h2 id="annPopupTitle" style="font-size:19px;font-weight:800;color:var(--ink);margin:0 0 10px"></h2>
+                <div id="annPopupMessage" style="font-size:14px;color:var(--body);line-height:1.6"></div>
+                <label style="display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13px;color:var(--muted);cursor:pointer">
+                    <input type="checkbox" id="annDontShowToday">
+                    <span data-id="Jangan tampilkan hari ini" data-en="Don't show today">Jangan tampilkan hari ini</span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="wrap">
+
+        <!-- Top bar -->
+        <div class="topbar">
+            <div class="brand">
+                <div class="brand-mark">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <div class="brand-name">Yuja<span>Mail</span></div>
+            </div>
+            <div class="seg">
+                <button onclick="setLanguage('id')" id="langId" class="seg-btn">ID</button>
+                <button onclick="setLanguage('en')" id="langEn" class="seg-btn active">EN</button>
+            </div>
+        </div>
+
+        <!-- Page title kept for SEO / screen readers only -->
+        <h1 class="sr-only">YujaMail - Email Sementara / Temporary Email</h1>
+
+        <!-- Email card -->
+        <div class="card">
+            <div class="tabs">
+                <button id="tabNormal" class="tab active" onclick="setReaderMode(false)" data-id="Email Sementara" data-en="Temporary Email">Email Sementara</button>
+                <button id="tabReader" class="tab" onclick="setReaderMode(true)">Outlook Reader</button>
+            </div>
+
+            <div id="emailNormalContent">
+                <p class="label" data-id="Alamat Email Kamu" data-en="Your Email Address">Alamat Email Kamu</p>
+
+                <div class="addr">
+                    <svg class="mail-ico" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <input type="text" id="emailInput" readonly>
+                    <button onclick="copyEmail()" id="btnCopy" class="icon-btn" title="Copy email" aria-label="Copy email">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    </button>
+                </div>
+
+                <div id="domainStatus" class="hidden">
+                    <span id="domainApproved" class="chip ok hidden">
+                        <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        <span>Domain approved</span>
+                    </span>
+                    <span id="domainNotConnected" class="chip bad hidden">
+                        <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"></path></svg>
+                        <span data-id="Domain not connected" data-en="Domain not connected">Domain tidak terhubung</span>
+                    </span>
+                    <span id="domainChecking" class="chip warn">
+                        <svg class="spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        <span data-id="Checking domain..." data-en="Checking domain...">Mengecek domain...</span>
+                    </span>
+                </div>
+
+                <div class="actions">
+                    <button onclick="generateNewEmail()" class="btn btn-primary">
+                        <svg id="generateIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        <span data-id="Buat Baru" data-en="New Email">Buat Baru</span>
+                    </button>
+                    <button onclick="reloadEmails()" class="btn btn-ghost">
+                        <svg id="reloadIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        <span data-id="Refresh" data-en="Refresh">Refresh</span>
+                    </button>
+                    <button onclick="openCustomModal()" class="btn btn-ghost">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path></svg>
+                        <span data-id="Custom" data-en="Custom">Custom</span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="outlookReaderContent" class="hidden">
+                <p class="reader-hint">Tempel combo Outlook <code>email|password|token</code> untuk baca inbox langsung.</p>
+                <textarea id="outlookReaderInput" rows="2" class="ta" placeholder="email@outlook.com|password|M.C510...$$|9e5f94bc..."></textarea>
+                <button id="outlookReaderBtn" onclick="readOutlookInbox()" class="btn btn-primary btn-block" style="margin-top:10px">Read Inbox</button>
+                <div id="outlookReaderResult" class="hidden">
+                    <div class="reader-bar">
+                        <p id="outlookReaderEmail" class="who"></p>
+                        <div style="display:flex;gap:8px;flex-shrink:0">
+                            <button onclick="extractOutlookOtp()" class="btn btn-soft btn-sm">Ambil OTP</button>
+                            <button onclick="readOutlookInbox()" class="btn btn-ghost btn-sm">Refresh</button>
+                        </div>
+                    </div>
+                    <div id="outlookReaderOtp" class="otp-box hidden">
+                        <p class="otp-label">OTP ditemukan</p>
+                        <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-top:4px">
+                            <span id="outlookReaderOtpValue" class="otp-code"></span>
+                            <button onclick="copyOutlookOtp()" class="btn btn-primary btn-sm">Copy</button>
+                        </div>
+                    </div>
+                    <div id="outlookReaderEmails" class="reader-list"></div>
+                </div>
+                <p id="outlookReaderError" class="alert err hidden"></p>
+            </div>
+        </div>
+
+        <!-- Inbox (hidden while Outlook Reader mode is active) -->
+        <div id="inboxSection">
+            <div class="inbox-head">
+                <h2><span data-id="Kotak Masuk" data-en="Inbox">Kotak Masuk</span><span id="emailCount" class="count">(0)</span></h2>
+            </div>
+
+            <div class="list" id="inboxList">
+                <div id="emptyState" class="state">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <p data-id="Belum ada email masuk" data-en="No emails yet">Belum ada email masuk</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="foot">
+            <div class="foot-links">
+                <a href="/about.html" data-id="Tentang" data-en="About">Tentang</a>
+                <span class="foot-sep">•</span>
+                <a href="/add-domain.html" data-id="Tambah Domain" data-en="Add Domain">Tambah Domain</a>
+                <span class="foot-sep">•</span>
+                <a href="/api-docs.html" title="API Documentation">API Docs</a>
+                <span class="foot-sep">•</span>
+                <a href="/privacy.html" data-id="Privasi" data-en="Privacy">Privasi</a>
+                <span class="foot-sep">•</span>
+                <a href="/terms.html" data-id="Ketentuan" data-en="Terms">Ketentuan</a>
+            </div>
+            <p class="foot-copy">© 2026 YujaMail — Layanan Email Sementara Gratis Indonesia · @yujamail.biz.id</p>
+        </footer>
+    </div>
+
+    <!-- Custom Email Modal -->
+    <div id="customModal" class="overlay hidden">
+        <div class="modal">
+            <div class="modal-head">
+                <h2 data-id="Input Email Custom" data-en="Custom Email">Input Email Custom</h2>
+                <button onclick="closeCustomModal()" class="x">&times;</button>
+            </div>
+            <label class="field-label" data-id="Alamat Email Lengkap:" data-en="Full Email Address:">Alamat Email Lengkap:</label>
+            <input type="text" id="customFullEmail" class="input" placeholder="azerbayas@yujamail.biz.id">
+            <p class="hint" data-id="Contoh: azerbayas@yujamail.biz.id" data-en="Example: azerbayas@yujamail.biz.id">Contoh: azerbayas@yujamail.biz.id</p>
+            <button onclick="confirmCustomEmail()" class="btn btn-primary btn-block" style="margin-top:16px">
+                <span data-id="Gunakan Email Ini" data-en="Use This Email">Gunakan Email Ini</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Private Inbox PIN Modal -->
+    <div id="pinModal" class="overlay hidden">
+        <div class="modal">
+            <div class="modal-head">
+                <h2 data-id="Akses Inbox Private" data-en="Private Inbox Access">Akses Inbox Private</h2>
+                <button onclick="closePinModal()" class="x">&times;</button>
+            </div>
+            <form id="pinAccessForm">
+                <p id="pinModalDescription" class="hint" style="margin:0 0 14px;font-size:13.5px" data-id="Masukkan PIN buyer untuk membuka inbox ini." data-en="Enter buyer PIN to access this inbox.">Masukkan PIN buyer untuk membuka inbox ini.</p>
+                <div class="readonly-box" style="margin-bottom:14px"><b style="color:var(--ink)">Email:</b> <span id="pinModalEmailLabel">-</span></div>
+                <label for="pinModalInput" class="field-label" data-id="PIN Buyer" data-en="Buyer PIN">PIN Buyer</label>
+                <input type="password" id="pinModalInput" inputmode="numeric" required class="input" placeholder="••••••">
+                <p id="pinModalError" class="alert err hidden"></p>
+                <div style="display:flex;gap:10px;margin-top:16px">
+                    <button type="button" onclick="closePinModal()" class="btn btn-ghost btn-block"><span data-id="Batal" data-en="Cancel">Batal</span></button>
+                    <button id="pinSubmitButton" type="submit" class="btn btn-primary btn-block"><span data-id="Akses Inbox" data-en="Access Inbox">Akses Inbox</span></button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"><span id="toastIcon"></span><span id="toastText">Email berhasil disalin!</span></div>
+
+    <script>
+        // Configuration
+        const DOMAIN = 'yujamail.biz.id';
+        const BUYER_TOKEN_MAP_KEY = 'buyer_token_map';
+        const BUYER_SYNC_MODE_MAP_KEY = 'buyer_sync_mode_map';
+        const BUYER_INBOX_POLL_INTERVAL_MS = 2000;
+        const FORWARD_SINK_INBOX = `email@${DOMAIN}`.toLowerCase();
+        let currentEmail = '';
+        let socket = null;
+        let emails = [];
+        let buyerTokenMap = {};
+        let buyerSyncModeMap = {};
+        let pinModalTargetEmail = '';
+        let buyerLatestPollTimer = null;
+        let buyerLatestPollInFlight = false;
+        let currentLang = localStorage.getItem('lang') || 'en'; // Default English
+
+        // Translations
+        const translations = {
+            id: {
+                'SIAP MENERIMA PESAN': 'SIAP MENERIMA PESAN',
+                'Email Sementara': 'Email Sementara',
+                'Terima email verifikasi & OTP tanpa daftar.': 'Terima email verifikasi & OTP tanpa daftar.',
+                'Jangan tampilkan hari ini': 'Jangan tampilkan hari ini',
+                'Alamat Email Kamu': 'Alamat Email Kamu',
+                'Salin': 'Salin Email',
+                'Refresh': 'Refresh',
+                'Buat Baru': 'Buat Baru',
+                'Domain approved': 'Domain terhubung',
+                'Domain not connected': 'Domain tidak terhubung',
+                'Checking domain...': 'Mengecek domain...',
+                'Kotak Masuk': 'Kotak Masuk',
+                'Bersihkan': 'Bersihkan',
+                'Belum ada email masuk': 'Belum ada email masuk',
+                'Email akan muncul di sini secara real-time': 'Email akan muncul di sini secara real-time',
+                'Email berhasil disalin!': 'Email berhasil disalin!',
+                'Email diperbarui!': 'Email diperbarui!',
+                'Email baru telah dibuat!': 'Email baru telah dibuat!',
+                'Email baru masuk!': 'Email baru masuk!',
+                'Semua pesan dihapus!': 'Semua pesan dihapus!',
+                'Tentang': 'Tentang',
+                'Tambah Domain': 'Tambah Domain',
+                'Privasi': 'Privasi',
+                'Ketentuan': 'Ketentuan',
+                'uptime': 'uptime',
+                'Custom': 'Custom',
+                'Input Email Custom': 'Input Email Custom',
+                'Alamat Email Lengkap:': 'Alamat Email Lengkap:',
+                'Contoh: azerbayas@yujamail.biz.id': 'Contoh: azerbayas@yujamail.biz.id',
+                'Gunakan Email Ini': 'Gunakan Email Ini',
+                'Email tidak valid': 'Email tidak valid',
+                'Format email harus: username@domain.com': 'Format email harus: username@domain.com',
+                'Batal': 'Batal',
+                'Akses Inbox': 'Akses Inbox',
+                'Akses Inbox Private': 'Akses Inbox Private',
+                'Masukkan PIN buyer untuk membuka inbox ini.': 'Masukkan PIN buyer untuk membuka inbox ini.',
+                'PIN Buyer': 'PIN Buyer',
+                'Inbox private terdeteksi. Masukkan PIN buyer.': 'Inbox private terdeteksi. Masukkan PIN buyer.',
+                'PIN buyer salah atau tidak valid': 'PIN buyer salah atau tidak valid',
+                'Akses inbox private berhasil': 'Akses inbox private berhasil',
+                'Sesi buyer habis, masukkan PIN lagi': 'Sesi buyer habis, masukkan PIN lagi'
+            },
+            en: {
+                'SIAP MENERIMA PESAN': 'READY TO RECEIVE',
+                'Email Sementara': 'Temporary Email',
+                'Terima email verifikasi & OTP tanpa daftar.': 'Receive verification emails & OTP, no sign-up.',
+                'Jangan tampilkan hari ini': "Don't show today",
+                'Alamat Email Kamu': 'Your Email Address',
+                'Salin': 'Copy Email',
+                'Refresh': 'Refresh',
+                'Buat Baru': 'New Email',
+                'Domain approved': 'Domain connected',
+                'Domain not connected': 'Domain not connected',
+                'Checking domain...': 'Checking domain...',
+                'Kotak Masuk': 'Inbox',
+                'Bersihkan': 'Clear',
+                'Belum ada email masuk': 'No emails yet',
+                'Email akan muncul di sini secara real-time': 'Emails will appear here in real-time',
+                'Email berhasil disalin!': 'Email copied successfully!',
+                'Email diperbarui!': 'Emails refreshed!',
+                'Email baru telah dibuat!': 'New email created!',
+                'Email baru masuk!': 'New email received!',
+                'Semua pesan dihapus!': 'All messages cleared!',
+                'Tentang': 'About',
+                'Tambah Domain': 'Add Domain',
+                'Privasi': 'Privacy',
+                'Ketentuan': 'Terms',
+                'uptime': 'uptime',
+                'Custom': 'Custom',
+                'Input Email Custom': 'Custom Email',
+                'Alamat Email Lengkap:': 'Full Email Address:',
+                'Contoh: azerbayas@yujamail.biz.id': 'Example: azerbayas@yujamail.biz.id',
+                'Gunakan Email Ini': 'Use This Email',
+                'Email tidak valid': 'Invalid email',
+                'Format email harus: username@domain.com': 'Email format must be: username@domain.com',
+                'Batal': 'Cancel',
+                'Akses Inbox': 'Access Inbox',
+                'Akses Inbox Private': 'Private Inbox Access',
+                'Masukkan PIN buyer untuk membuka inbox ini.': 'Enter buyer PIN to access this inbox.',
+                'PIN Buyer': 'Buyer PIN',
+                'Inbox private terdeteksi. Masukkan PIN buyer.': 'Private inbox detected. Please enter buyer PIN.',
+                'PIN buyer salah atau tidak valid': 'Invalid buyer PIN',
+                'Akses inbox private berhasil': 'Private inbox access granted',
+                'Sesi buyer habis, masukkan PIN lagi': 'Buyer session expired, enter PIN again'
+            }
+        };
+
+        // Language switcher
+        function setLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('lang', lang);
+
+            // Update button states
+            document.getElementById('langId').classList.toggle('active', lang === 'id');
+            document.getElementById('langEn').classList.toggle('active', lang === 'en');
+
+            // Update all translatable elements
+            document.querySelectorAll('[data-id]').forEach(el => {
+                const key = el.getAttribute('data-id');
+                if (translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            // Update modal if open
+            updateModalLanguage();
+        }
+
+        // Pasted addresses can contain invisible characters (zero-width space,
+        // word joiner) that look identical but break the inbox lookup.
+        function stripInvisible(value) {
+            return String(value || '').replace(/\p{Cf}/gu, '');
+        }
+
+        function normalizeEmailValue(email) {
+            return stripInvisible(email).trim().toLowerCase();
+        }
+
+        function isProtectedSinkAddress(email) {
+            return normalizeEmailValue(email) === FORWARD_SINK_INBOX;
+        }
+
+        const fallbackPeople = [
+            'alex', 'aria', 'bima', 'dina', 'fajar', 'hana', 'ivan', 'jason', 'kevin', 'luna',
+            'mika', 'nadia', 'nora', 'oliver', 'putri', 'rafa', 'rani', 'rio', 'sara', 'vania', 'zane'
+        ];
+        const fallbackObjects = [
+            'atlas', 'blaze', 'canvas', 'comet', 'delta', 'drift', 'ember', 'falcon', 'frost', 'galaxy',
+            'horizon', 'lotus', 'meteor', 'nova', 'orbit', 'pixel', 'rocket', 'shadow', 'summit', 'vortex', 'zenith'
+        ];
+        const fallbackAdjectives = [
+            'brave', 'bright', 'calm', 'clever', 'cool', 'cosmic', 'epic', 'fresh', 'golden', 'happy',
+            'lucky', 'magic', 'rapid', 'silent', 'smart', 'solid', 'stellar', 'swift', 'ultra', 'vivid', 'wild'
+        ];
+
+        function pickFallback(arr) {
+            return arr[Math.floor(Math.random() * arr.length)] || 'mail';
+        }
+
+        function randomDigits(length = 3) {
+            let result = '';
+            for (let i = 0; i < length; i++) {
+                result += Math.floor(Math.random() * 10);
+            }
+            return result;
+        }
+
+        function generateFallbackUsername() {
+            const pattern = Math.floor(Math.random() * 4);
+            let base = '';
+
+            if (pattern === 0) {
+                base = `${pickFallback(fallbackAdjectives)}${pickFallback(fallbackObjects)}`;
+            } else if (pattern === 1) {
+                base = `${pickFallback(fallbackPeople)}${pickFallback(fallbackObjects)}`;
+            } else if (pattern === 2) {
+                base = `${pickFallback(fallbackPeople)}${pickFallback(fallbackAdjectives)}`;
+            } else {
+                base = `${pickFallback(fallbackObjects)}${pickFallback(fallbackPeople)}`;
+            }
+
+            return `${base}${randomDigits(3)}`.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 32);
+        }
+
+        function loadBuyerTokenMap() {
+            try {
+                const raw = localStorage.getItem(BUYER_TOKEN_MAP_KEY);
+                if (!raw) return {};
+                const parsed = JSON.parse(raw);
+                if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+                    return {};
+                }
+                return parsed;
+            } catch (error) {
+                return {};
+            }
+        }
+
+        function persistBuyerTokenMap() {
+            localStorage.setItem(BUYER_TOKEN_MAP_KEY, JSON.stringify(buyerTokenMap));
+        }
+
+        function getBuyerTokenForCurrentEmail() {
+            const key = normalizeEmailValue(currentEmail);
+            return key ? (buyerTokenMap[key] || '') : '';
+        }
+
+        function setBuyerTokenForEmail(email, token) {
+            const key = normalizeEmailValue(email);
+            if (!key || !token) return;
+            buyerTokenMap[key] = token;
+            persistBuyerTokenMap();
+        }
+
+        function clearBuyerTokenForEmail(email) {
+            const key = normalizeEmailValue(email);
+            if (!key) return;
+            if (buyerTokenMap[key]) {
+                delete buyerTokenMap[key];
+                persistBuyerTokenMap();
+            }
+        }
+
+        function loadBuyerSyncModeMap() {
+            try {
+                const raw = localStorage.getItem(BUYER_SYNC_MODE_MAP_KEY);
+                if (!raw) return {};
+                const parsed = JSON.parse(raw);
+                return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
+            } catch (_) { return {}; }
+        }
+
+        function persistBuyerSyncModeMap() {
+            localStorage.setItem(BUYER_SYNC_MODE_MAP_KEY, JSON.stringify(buyerSyncModeMap));
+        }
+
+        function setBuyerSyncMode(email, mode) {
+            const key = normalizeEmailValue(email);
+            if (!key || !mode) return;
+            buyerSyncModeMap[key] = mode;
+            persistBuyerSyncModeMap();
+        }
+
+        function isPinModalVisible() {
+            const modal = document.getElementById('pinModal');
+            return !!modal && !modal.classList.contains('hidden');
+        }
+
+        async function pollBuyerLatestEmail() {
+            if (document.hidden) return;
+            if (buyerLatestPollInFlight) return;
+
+            const buyerToken = getBuyerTokenForCurrentEmail();
+            if (!buyerToken) return;
+
+            buyerLatestPollInFlight = true;
+            try {
+                const response = await fetch('/api/buyer/emails/latest', {
+                    headers: {
+                        Authorization: `Bearer ${buyerToken}`
+                    }
+                });
+
+                if (response.status === 401 || response.status === 403) {
+                    clearBuyerTokenForEmail(currentEmail);
+                    if (!isPinModalVisible()) {
+                        openPinModal(currentEmail, translations[currentLang]['Sesi buyer habis, masukkan PIN lagi']);
+                    }
+                    return;
+                }
+
+                if (!response.ok) {
+                    return;
+                }
+
+                const data = await response.json();
+                const latest = data && data.email ? data.email : null;
+                if (!latest || !latest.id) {
+                    return;
+                }
+
+                const exists = emails.some((item) => Number(item.id) === Number(latest.id));
+                if (exists) {
+                    return;
+                }
+
+                if (emails.length === 0) {
+                    await loadEmails();
+                    return;
+                }
+
+                addEmailToInbox(latest, true);
+            } catch (error) {
+                console.error('Error polling buyer latest email:', error);
+            } finally {
+                buyerLatestPollInFlight = false;
+            }
+        }
+
+        function startBuyerInboxPolling() {
+            if (buyerLatestPollTimer) {
+                clearInterval(buyerLatestPollTimer);
+            }
+
+            buyerLatestPollTimer = setInterval(() => {
+                pollBuyerLatestEmail();
+            }, BUYER_INBOX_POLL_INTERVAL_MS);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', async function () {
+            buyerTokenMap = loadBuyerTokenMap();
+            buyerSyncModeMap = loadBuyerSyncModeMap();
+            setLanguage(currentLang); // Apply saved language
+            await initializeEmail();
+            connectWebSocket();
+            startBuyerInboxPolling();
+        });
+
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) {
+                pollBuyerLatestEmail();
+            }
+        });
+
+        // Get email from URL or generate new one
+        async function initializeEmail() {
+            const path = window.location.pathname.substring(1); // Remove leading /
+
+            if (path && path.includes('@')) {
+                // Email specified in URL - use it but clean the URL
+                currentEmail = stripInvisible(decodeURIComponent(path)).trim();
+                // Clean URL to just show domain
+                window.history.replaceState({}, '', '/');
+            } else if (path && path.includes('.')) {
+                // Domain specified (e.g. /rith.me) - generate random email with this domain
+                const domain = stripInvisible(decodeURIComponent(path)).trim();
+                const username = await generateRandomUsername();
+                currentEmail = `${username}@${domain}`;
+                // Clean URL to just show domain
+                window.history.replaceState({}, '', '/');
+            } else {
+                // Generate random email
+                currentEmail = await generateRandomEmail();
+                // Keep URL clean (just /)
+            }
+
+            if (isProtectedSinkAddress(currentEmail)) {
+                currentEmail = await generateRandomEmail();
+            }
+
+            document.getElementById('emailInput').value = currentEmail;
+            checkDomainStatus();
+            loadEmails();
+        }
+
+        // Generate random username via backend API
+        async function generateRandomUsername() {
+            try {
+                const res = await fetch('/api/random-username');
+                const data = await res.json();
+                if (data.username) return data.username;
+            } catch (e) {}
+            // Fallback: keep readable + varied pattern
+            return generateFallbackUsername();
+        }
+
+        // Generate random email address on the service's own domain (yujamail.biz.id)
+        async function generateRandomEmail() {
+            const username = await generateRandomUsername();
+            return `${username}@${DOMAIN}`;
+        }
+
+        // Connect WebSocket for real-time updates
+        function connectWebSocket() {
+            socket = io({
+                transports: ['websocket', 'polling']
+            });
+
+            socket.on('connect', () => {
+                console.log('WebSocket connected');
+                socket.emit('subscribe', currentEmail);
+            });
+
+            socket.on('disconnect', () => {
+                console.log('WebSocket disconnected');
+            });
+
+            socket.on('new-email', (email) => {
+                console.log('New email received:', email);
+                addEmailToInbox(email, true); // true = new email animation
+                showToast(translations[currentLang]['Email baru masuk!'], 'green');
+            });
+        }
+
+        // Load existing emails (non-real-time)
+        async function loadEmails() {
+            try {
+                emails = []; // Reset
+                const inboxList = document.getElementById('inboxList');
+                inboxList.innerHTML = uiSpinner();
+
+                let data = null;
+                const buyerToken = getBuyerTokenForCurrentEmail();
+
+                const syncMode = buyerSyncModeMap[(currentEmail || '').toLowerCase()];
+                if (syncMode === 'graph-api-manual' && buyerToken) {
+                    inboxList.innerHTML = uiReadInboxBtn() + uiNotice('Klik Read Inbox untuk mengambil email dari Outlook');
+                    updateEmailCount();
+                    return;
+                }
+
+                if (buyerToken) {
+                    const buyerResponse = await fetch('/api/buyer/emails?limit=50', {
+                        headers: {
+                            Authorization: `Bearer ${buyerToken}`
+                        }
+                    });
+
+                    if (buyerResponse.ok) {
+                        data = await buyerResponse.json();
+                    } else if (buyerResponse.status === 401 || buyerResponse.status === 403) {
+                        clearBuyerTokenForEmail(currentEmail);
+                        openPinModal(currentEmail, translations[currentLang]['Sesi buyer habis, masukkan PIN lagi']);
+                    }
+                }
+
+                if (!data) {
+                    const response = await fetch(`/api/public/emails/${encodeURIComponent(currentEmail)}`);
+                    if (response.status === 403) {
+                        showPrivateLockedState();
+                        openPinModal(currentEmail, translations[currentLang]['Inbox private terdeteksi. Masukkan PIN buyer.']);
+                        return;
+                    }
+
+                    if (!response.ok) {
+                        throw new Error('Failed to fetch inbox');
+                    }
+
+                    data = await response.json();
+                }
+
+                if (data.success && data.emails && data.emails.length > 0) {
+                    inboxList.innerHTML = '';
+
+                    const syncMode = buyerSyncModeMap[(currentEmail || '').toLowerCase()];
+                    if (syncMode === 'graph-api-manual' && buyerToken) {
+                        inboxList.insertAdjacentHTML('beforeend', uiReadInboxBtn());
+                    }
+
+                    // Oldest first: addEmailToInbox prepends, so newest ends on top.
+                    const sortedEmails = data.emails.slice().sort((a, b) => compareEmailNewestFirst(b, a));
+
+                    // Add each email to UI
+                    for (const email of sortedEmails) {
+                        addEmailToInbox(email, false);
+                    }
+
+                    updateEmailCount();
+                    return;
+                }
+
+                // Show empty state if no emails
+                const syncMode2 = buyerSyncModeMap[(currentEmail || '').toLowerCase()];
+                if (syncMode2 === 'graph-api-manual' && buyerToken) {
+                    inboxList.innerHTML = uiReadInboxBtn();
+                    inboxList.insertAdjacentHTML('beforeend', uiNotice('Klik Read Inbox untuk mengambil email dari Outlook'));
+                    updateEmailCount();
+                } else {
+                    showEmptyState();
+                }
+            } catch (error) {
+                console.error('Error loading emails:', error);
+                showEmptyState();
+            }
+        }
+
+        // Add email to inbox UI
+        function addEmailToInbox(email, isNew = false) {
+            // Dedupe: socket push and polling can deliver the same email.
+            if (email && email.id != null && emails.some(e => Number(e.id) === Number(email.id))) {
+                return;
+            }
+            emails.unshift(email);
+
+            const inboxList = document.getElementById('inboxList');
+            const emptyState = document.getElementById('emptyState');
+
+            if (emptyState) {
+                emptyState.remove();
+            }
+
+            const emailDiv = createEmailElement(email, isNew);
+            // Live arrivals go by date, so a late-synced older email doesn't jump to the top.
+            let before = inboxList.firstChild;
+            if (isNew) {
+                const cards = Array.from(inboxList.children).filter(el => el.classList.contains('mail'));
+                const older = cards.find(el => el._email && compareEmailNewestFirst(email, el._email) < 0);
+                before = older || (cards.length ? cards[cards.length - 1].nextSibling : inboxList.firstChild);
+            }
+            inboxList.insertBefore(emailDiv, before);
+
+            updateEmailCount();
+
+            // Scroll to top if new email
+            if (isNew) {
+                emailDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Newest first; same timestamp -> higher id (saved later) first.
+        function compareEmailNewestFirst(a, b) {
+            const ta = a.received_at ? new Date(a.received_at).getTime() : 0;
+            const tb = b.received_at ? new Date(b.received_at).getTime() : 0;
+            return (tb - ta) || ((Number(b.id) || 0) - (Number(a.id) || 0));
+        }
+
+        // Shared small UI fragments (avoid duplicated markup).
+        function uiReadInboxBtn() {
+            return '<button type="button" class="btn btn-primary btn-block" style="margin-bottom:12px" onclick="readBuyerInbox()">Read Inbox</button>';
+        }
+        function uiSpinner(text) {
+            return '<div class="state"><div class="spinner"></div>' + (text ? ('<p style="margin-top:14px">' + escapeHtml(text) + '</p>') : '') + '</div>';
+        }
+        function uiNotice(text) {
+            return '<div class="state"><p>' + escapeHtml(text) + '</p></div>';
+        }
+
+        // Create an email list card (used by inbox AND outlook reader).
+        function createEmailElement(email, isNew = false) {
+            const article = document.createElement('div');
+            article.className = 'mail' + (isNew ? ' unread' : '');
+            article._email = email;
+
+            const senderName = extractSenderName(email.from);
+            const initial = (senderName.trim()[0] || '?').toUpperCase();
+            const timeAgo = getTimeAgo(email.received_at);
+            const dateStr = email.received_at ? new Date(email.received_at).toLocaleString('id-ID', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit', hour12:false }) : '';
+            const preview = extractTextPreview(email.body_text || email.body_html);
+
+            article.innerHTML = `
+                <button type="button" class="mail-row" onclick="toggleMail(this.closest('.mail'))">
+                    <span class="avatar">${escapeHtml(initial)}</span>
+                    <span class="mail-main">
+                        <span class="mail-sender">${isNew ? '<span class="udot"></span>' : ''}<span>${escapeHtml(senderName)}</span></span>
+                        <span class="mail-subject">${escapeHtml(email.subject || '(Tanpa subjek)')}</span>
+                        <span class="mail-preview">${escapeHtml(preview)}</span>
+                    </span>
+                    <span class="mail-side">
+                        <span class="mail-time">${escapeHtml(timeAgo)}<br><span style="font-size:10px;color:var(--faint)">${escapeHtml(dateStr)}</span></span>
+                        <svg class="chev" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </span>
+                </button>
+                <div class="email-content"></div>`;
+
+            return article;
+        }
+
+        // Render a sanitized email body into a sandboxed, auto-sized iframe
+        // (original formatting preserved; email scripts never run).
+        function renderMailBody(container, email) {
+            if (!email) { container.innerHTML = '<div class="mail-body-pad"><p class="mail-meta">(Tidak ada isi)</p></div>'; return; }
+
+            const meta = document.createElement('div');
+            meta.className = 'mail-meta';
+            meta.innerHTML = '<b>Dari:</b> ' + escapeHtml(email.from || '-');
+            container.appendChild(meta);
+
+            const hasHtml = !!(email.body_html && String(email.body_html).trim());
+            const inner = hasHtml && typeof DOMPurify !== 'undefined' ? DOMPurify.sanitize(String(email.body_html)) : '';
+
+            const frame = document.createElement('iframe');
+            frame.className = 'mail-frame';
+            frame.style.height = '140px';
+            frame.setAttribute('sandbox', 'allow-same-origin allow-popups allow-popups-to-escape-sandbox');
+            frame.referrerPolicy = 'no-referrer';
+
+            const doc = inner
+                ? `<!doctype html><html><head><meta charset="utf-8"><base target="_blank"><style>html,body{margin:0}body{padding:14px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;font-size:14px;color:#1f2937;line-height:1.55;word-wrap:break-word;overflow-wrap:anywhere}img{max-width:100%;height:auto}a{color:#2563eb}table{max-width:100%!important}</style></head><body>${inner}</body></html>`
+                : `<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0}body{padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:#374151;line-height:1.5;white-space:pre-wrap;word-wrap:break-word;overflow-wrap:anywhere}</style></head><body></body></html>`;
+
+            frame._measure = function () {
+                try { const d = frame.contentDocument; const h = d && d.body ? d.body.scrollHeight : 140; frame.style.height = Math.min(Math.max(h + 28, 90), 2200) + 'px'; } catch (_) {}
+            };
+            frame.addEventListener('load', function () {
+                try { if (!inner) frame.contentDocument.body.textContent = email.body_text || '(Tidak ada isi email)'; } catch (_) {}
+                frame._measure();
+            });
+            frame.srcdoc = doc;
+
+            const wrap = document.createElement('div');
+            wrap.className = 'mail-body-pad';
+            wrap.appendChild(frame);
+            container.appendChild(wrap);
+        }
+
+        // Toggle an email card open/closed (lazy-render body on first open).
+        function toggleMail(card) {
+            if (!card) return;
+            const willOpen = !card.classList.contains('open');
+            if (willOpen) {
+                const content = card.querySelector('.email-content');
+                if (content && !content.dataset.loaded) {
+                    renderMailBody(content, card._email);
+                    content.dataset.loaded = '1';
+                }
+                card.classList.remove('unread');
+            }
+            card.classList.toggle('open', willOpen);
+            if (willOpen) {
+                const f = card.querySelector('.mail-frame');
+                if (f && f._measure) setTimeout(f._measure, 30);
+            }
+        }
+
+        // Copy email to clipboard
+        function copyEmail() {
+            const input = document.getElementById('emailInput');
+            const btn = document.getElementById('btnCopy');
+
+            input.select();
+            navigator.clipboard.writeText(input.value);
+
+            btn.classList.add('is-copied');
+            showToast(translations[currentLang]['Email berhasil disalin!'], 'green');
+
+            setTimeout(() => {
+                btn.classList.remove('is-copied');
+            }, 1800);
+        }
+
+        // Reload emails (refresh button - check for new emails)
+        function reloadEmails() {
+            const icon = document.getElementById('reloadIcon');
+            icon.classList.add('animate-spin');
+
+            checkDomainStatus();
+            loadEmails();
+
+            setTimeout(() => {
+                icon.classList.remove('animate-spin');
+                showToast(translations[currentLang]['Email diperbarui!']);
+            }, 500);
+        }
+
+        // Generate new email address (create button - new email)
+        async function generateNewEmail() {
+            const icon = document.getElementById('generateIcon');
+            icon.classList.add('animate-spin');
+
+            setTimeout(async () => {
+                // Leave the old room BEFORE switching address.
+                const previousEmail = currentEmail;
+                currentEmail = await generateRandomEmail();
+                document.getElementById('emailInput').value = currentEmail;
+
+                // Clean URL - just show yujamail.biz.id without email path
+                window.history.replaceState({}, '', '/');
+
+                // Resubscribe WebSocket
+                if (socket && socket.connected) {
+                    if (previousEmail) socket.emit('unsubscribe', previousEmail);
+                    socket.emit('subscribe', currentEmail);
+                }
+
+                emails = [];
+                showEmptyState();
+                checkDomainStatus();
+                loadEmails();
+
+                icon.classList.remove('animate-spin');
+                showToast(translations[currentLang]['Email baru telah dibuat!']);
+            }, 300);
+        }
+
+        // Custom email modal functions
+        function openCustomModal() {
+            document.getElementById('customModal').classList.remove('hidden');
+            document.getElementById('customFullEmail').value = '';
+            updateModalLanguage();
+        }
+
+        function closeCustomModal() {
+            document.getElementById('customModal').classList.add('hidden');
+        }
+
+        function openPinModal(email = currentEmail, message = '') {
+            pinModalTargetEmail = normalizeEmailValue(email);
+
+            const modal = document.getElementById('pinModal');
+            const emailLabel = document.getElementById('pinModalEmailLabel');
+            const pinInput = document.getElementById('pinModalInput');
+            const errorLabel = document.getElementById('pinModalError');
+            const descriptionLabel = document.getElementById('pinModalDescription');
+
+            emailLabel.textContent = pinModalTargetEmail || '-';
+            pinInput.value = '';
+            errorLabel.classList.add('hidden');
+            errorLabel.textContent = '';
+            descriptionLabel.textContent = message || translations[currentLang]['Masukkan PIN buyer untuk membuka inbox ini.'];
+
+            modal.classList.remove('hidden');
+            setTimeout(() => pinInput.focus(), 50);
+        }
+
+        function closePinModal() {
+            const modal = document.getElementById('pinModal');
+            modal.classList.add('hidden');
+            pinModalTargetEmail = '';
+        }
+
+        async function submitPinAccess(event) {
+            event.preventDefault();
+            const pin = document.getElementById('pinModalInput').value.trim();
+            const submitBtn = document.getElementById('pinSubmitButton');
+            const errorLabel = document.getElementById('pinModalError');
+            const loginEmail = pinModalTargetEmail || normalizeEmailValue(currentEmail);
+
+            if (!loginEmail || !pin) {
+                errorLabel.textContent = translations[currentLang]['PIN buyer salah atau tidak valid'];
+                errorLabel.classList.remove('hidden');
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = currentLang === 'id' ? 'Memproses...' : 'Processing...';
+            errorLabel.classList.add('hidden');
+
+            try {
+                const response = await fetch('/api/buyer/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email: loginEmail, pin })
+                });
+
+                const data = await response.json().catch(() => ({}));
+                if (response.status === 429) {
+                    throw new Error(currentLang === 'id' ? 'Terlalu banyak percobaan. Tunggu 1 menit lalu coba lagi.' : 'Too many attempts. Wait 1 minute and try again.');
+                }
+                if (!response.ok || !data.token) {
+                    throw new Error(data.error || translations[currentLang]['PIN buyer salah atau tidak valid']);
+                }
+
+                setBuyerTokenForEmail(loginEmail, data.token);
+                if (data.buyer && data.buyer.sync_mode) {
+                    setBuyerSyncMode(loginEmail, data.buyer.sync_mode);
+                }
+                closePinModal();
+                await loadEmails();
+                showToast(translations[currentLang]['Akses inbox private berhasil'], 'green');
+            } catch (error) {
+                errorLabel.textContent = error.message || translations[currentLang]['PIN buyer salah atau tidak valid'];
+                errorLabel.classList.remove('hidden');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span data-id="Akses Inbox" data-en="Access Inbox">${currentLang === 'id' ? 'Akses Inbox' : 'Access Inbox'}</span>`;
+            }
+        }
+
+        function showPrivateLockedState() {
+            const inboxList = document.getElementById('inboxList');
+            inboxList.innerHTML = `
+                <div id="emptyState" class="state locked">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                            d="M12 11c0-1.657 1.343-3 3-3s3 1.343 3 3v2h1a1 1 0 011 1v5a1 1 0 01-1 1H5a1 1 0 01-1-1v-5a1 1 0 011-1h1v-2c0-3.314 2.686-6 6-6s6 2.686 6 6v2"></path>
+                    </svg>
+                    <p>${escapeHtml(translations[currentLang]['Inbox private terdeteksi. Masukkan PIN buyer.'])}</p>
+                </div>`;
+            updateEmailCount();
+        }
+
+        function confirmCustomEmail() {
+            const customEmail = stripInvisible(document.getElementById('customFullEmail').value).trim();
+
+            // Validation: Check if email is valid
+            if (!customEmail) {
+                alert(translations[currentLang]['Email tidak valid']);
+                return;
+            }
+
+            // Check email format: must contain @ and domain
+            const emailRegex = /^[a-zA-Z0-9._+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (!emailRegex.test(customEmail)) {
+                alert(translations[currentLang]['Format email harus: username@domain.com']);
+                return;
+            }
+
+            if (isProtectedSinkAddress(customEmail)) {
+                alert('Alamat ini khusus forward sink dan tidak bisa diakses langsung.');
+                return;
+            }
+
+            closeCustomModal();
+
+            // Leave the old room BEFORE switching address.
+            const previousEmail = currentEmail;
+            currentEmail = customEmail;
+            document.getElementById('emailInput').value = currentEmail;
+
+            // Clean URL - just show yujamail.biz.id
+            window.history.replaceState({}, '', '/');
+
+            // Resubscribe WebSocket
+            if (socket && socket.connected) {
+                if (previousEmail) socket.emit('unsubscribe', previousEmail);
+                socket.emit('subscribe', currentEmail);
+            }
+
+            emails = [];
+            showEmptyState();
+            checkDomainStatus();
+            loadEmails();
+
+            showToast(translations[currentLang]['Email baru telah dibuat!']);
+        }
+
+        document.getElementById('pinAccessForm').addEventListener('submit', submitPinAccess);
+        document.getElementById('pinModal').addEventListener('click', (event) => {
+            if (event.target === event.currentTarget) {
+                closePinModal();
+            }
+        });
+
+        function updateModalLanguage() {
+            ['customModal', 'pinModal'].forEach((modalId) => {
+                const modal = document.getElementById(modalId);
+                if (modal && !modal.classList.contains('hidden')) {
+                    modal.querySelectorAll('[data-id]').forEach(element => {
+                        const idText = element.getAttribute('data-id');
+                        const enText = element.getAttribute('data-en');
+                        element.textContent = currentLang === 'id' ? idText : enText;
+                    });
+                }
+            });
+        }
+
+        // Clear all emails
+        async function readBuyerInbox() {
+            const buyerToken = getBuyerTokenForCurrentEmail();
+            if (!buyerToken) return;
+            const inboxList = document.getElementById('inboxList');
+            inboxList.innerHTML = uiSpinner('Mengambil email dari Outlook...');
+            try {
+                let syncError = null;
+                let outlookEmails = null;
+                const syncRes = await fetch('/api/buyer/emails/latest?sync=1', {
+                    headers: { Authorization: `Bearer ${buyerToken}` }
+                });
+                if (syncRes.ok) {
+                    const syncData = await syncRes.json().catch(() => null);
+                    syncError = syncData && syncData.sync_error;
+                    if (syncData && Array.isArray(syncData.outlook_emails)) outlookEmails = syncData.outlook_emails;
+                }
+                const emailRes = await fetch('/api/buyer/emails?limit=50', {
+                    headers: { Authorization: `Bearer ${buyerToken}` }
+                });
+                if (!emailRes.ok) throw new Error('Failed to fetch');
+                const data = await emailRes.json();
+                let emailList = (data.emails || []).slice();
+                if (outlookEmails) {
+                    // Outlook inbox: the mailbox's last 7 emails (any age), merged
+                    // with stored ones and de-duplicated by subject + receive time.
+                    const seen = new Set();
+                    const keyOf = (em) => (em.subject || '') + '|' + new Date(em.received_at).getTime();
+                    emailList = outlookEmails.concat(emailList).filter((em) => {
+                        const k = keyOf(em);
+                        if (seen.has(k)) return false;
+                        seen.add(k);
+                        return true;
+                    }).sort(compareEmailNewestFirst).slice(0, 7);
+                } else {
+                    emailList.sort(compareEmailNewestFirst);
+                }
+                emails = [];
+
+                inboxList.innerHTML = uiReadInboxBtn();
+                if (syncError) {
+                    inboxList.insertAdjacentHTML('beforeend', '<p class="alert err" style="margin:0 0 12px">' + escapeHtml(syncError) + '</p>');
+                }
+
+                if (emailList.length === 0) {
+                    inboxList.insertAdjacentHTML('beforeend', uiNotice('Belum ada email.'));
+                } else {
+                    const emailContainer = document.createElement('div');
+                    emailContainer.className = 'list';
+                    for (const em of emailList) {
+                        emails.push(em);
+                        emailContainer.appendChild(createEmailElement(em, false));
+                    }
+                    inboxList.appendChild(emailContainer);
+                }
+                updateEmailCount();
+            } catch (err) {
+                inboxList.innerHTML = '<div class="state"><p style="color:var(--danger)">Gagal mengambil email: ' + escapeHtml(err.message || 'Error') + '</p><button class="btn btn-primary btn-sm" style="margin-top:12px" onclick="readBuyerInbox()">Coba Lagi</button></div>';
+            }
+        }
+
+        // Show empty state
+        function showEmptyState() {
+            const inboxList = document.getElementById('inboxList');
+            const msg = translations[currentLang]['Belum ada email masuk'] || 'Belum ada pesan masuk';
+            inboxList.innerHTML = `
+                <div id="emptyState" class="state">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                    <p>${escapeHtml(msg)}</p>
+                </div>`;
+            updateEmailCount();
+        }
+
+        // Update email count
+        function updateEmailCount() {
+            document.getElementById('emailCount').textContent = `(${emails.length})`;
+        }
+
+        // Show toast notification
+        let _toastTimer = null;
+        function showToast(messageKey, color = 'gray') {
+            const toast = document.getElementById('toast');
+            const toastText = document.getElementById('toastText');
+
+            const message = translations[currentLang][messageKey] || messageKey;
+            toastText.textContent = message;
+            toast.classList.toggle('ok', color === 'green');
+            toast.classList.add('show');
+
+            if (_toastTimer) clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(() => { toast.classList.remove('show'); }, 2800);
+        }
+
+        // Helper: Extract sender name from email
+        function extractSenderName(from) {
+            if (!from) return 'Unknown';
+            const match = from.match(/^(.+?)\s*</) || from.match(/^([^@]+)/);
+            return match ? match[1].trim() : from;
+        }
+
+        // Helper: Get relative time
+        function getTimeAgo(timestamp) {
+            const now = new Date();
+            const past = new Date(timestamp);
+            const diffMs = now - past;
+            const diffMins = Math.floor(diffMs / 60000);
+
+            if (diffMins < 1) return 'Baru saja';
+            if (diffMins < 60) return `${diffMins} menit lalu`;
+
+            const diffHours = Math.floor(diffMins / 60);
+            if (diffHours < 24) return `${diffHours} jam lalu`;
+
+            const diffDays = Math.floor(diffHours / 24);
+            return `${diffDays} hari lalu`;
+        }
+
+        // Helper: Extract text preview
+        function extractTextPreview(text, maxLength = 100) {
+            if (!text) return '';
+            const plain = text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+            return plain.length > maxLength ? plain.substring(0, maxLength) + '...' : plain;
+        }
+
+        // Helper: Escape HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Cached service uptime (days) from public endpoint. Never NaN.
+        let _uptimeDaysCache = null;
+        async function getServiceUptimeDays() {
+            if (_uptimeDaysCache !== null) return _uptimeDaysCache;
+            try {
+                const res = await fetch('/api/uptime');
+                const data = await res.json();
+                const days = Number(data.uptime_days);
+                _uptimeDaysCache = Number.isFinite(days) && days >= 0 ? days : 0;
+            } catch (_) {
+                _uptimeDaysCache = 0;
+            }
+            return _uptimeDaysCache;
+        }
+
+        function daysSince(dateValue) {
+            if (!dateValue) return null;
+            const d = new Date(dateValue);
+            if (Number.isNaN(d.getTime())) return null;
+            const days = Math.floor((Date.now() - d.getTime()) / 86400000);
+            return days >= 0 ? days : null;
+        }
+
+        function setApprovedUptimeText(days) {
+            const approved = document.getElementById('domainApproved');
+            if (!approved) return;
+            const label = currentLang === 'id'
+                ? `Domain terhubung (uptime ${days} hari)`
+                : `Domain approved (uptime ${days} days)`;
+            approved.querySelector('span').textContent = label;
+        }
+
+        // Check domain connection status
+        async function checkDomainStatus() {
+            if (!currentEmail || !currentEmail.includes('@')) return;
+
+            const domain = currentEmail.split('@')[1];
+            const normalizedEmail = normalizeEmailValue(currentEmail);
+            const statusContainer = document.getElementById('domainStatus');
+            const checking = document.getElementById('domainChecking');
+            const approved = document.getElementById('domainApproved');
+            const notConnected = document.getElementById('domainNotConnected');
+
+            // Show status container
+            statusContainer.classList.remove('hidden');
+            checking.classList.remove('hidden');
+            approved.classList.add('hidden');
+            notConnected.classList.add('hidden');
+
+            try {
+                // Check if domain is our primary domain (yujamail.biz.id)
+                const primaryDomain = 'yujamail.biz.id';
+
+                if (domain === primaryDomain || domain === 'localhost' || domain.includes(window.location.hostname)) {
+                    // Default domain - always approved. Show real service uptime.
+                    checking.classList.add('hidden');
+                    approved.classList.remove('hidden');
+                    setApprovedUptimeText(await getServiceUptimeDays());
+                    return;
+                }
+
+                const buyerToken = getBuyerTokenForCurrentEmail();
+                if (buyerToken) {
+                    checking.classList.add('hidden');
+                    approved.classList.remove('hidden');
+                    approved.querySelector('span').textContent = currentLang === 'id'
+                        ? 'Inbox private terhubung (PIN aktif)'
+                        : 'Private inbox connected (PIN active)';
+                    return;
+                }
+
+                const privateProbe = await fetch(`/api/public/emails/${encodeURIComponent(normalizedEmail)}?limit=1`);
+                if (privateProbe.status === 403) {
+                    checking.classList.add('hidden');
+                    approved.classList.remove('hidden');
+                    approved.querySelector('span').textContent = currentLang === 'id'
+                        ? 'Inbox private terhubung (butuh PIN)'
+                        : 'Private inbox connected (PIN required)';
+                    return;
+                }
+
+                // Verify domain via DNS - THIS IS THE SOURCE OF TRUTH
+                const verifyResponse = await fetch(`/api/domain/verify/${domain}`);
+                const verifyData = await verifyResponse.json();
+
+                // Also fetch domain list for uptime info
+                const domainsResponse = await fetch(`/api/domains?domain=${encodeURIComponent(domain)}`);
+                const domainsData = await domainsResponse.json();
+                const domainData = domainsData.domains?.find(d => d.domain === domain);
+
+                checking.classList.add('hidden');
+
+                // USE DNS VERIFICATION RESULT as the source of truth
+                if (verifyData.success && verifyData.verified) {
+                    // DNS verified - domain is connected!
+                    approved.classList.remove('hidden');
+
+                    // Prefer this domain's own connect date; fall back to service uptime.
+                    const domainDays = domainData ? daysSince(domainData.created_at) : null;
+                    if (domainDays !== null) {
+                        setApprovedUptimeText(domainDays);
+                    } else {
+                        setApprovedUptimeText(await getServiceUptimeDays());
+                    }
+                } else {
+                    // DNS not verified - domain not connected
+                    notConnected.classList.remove('hidden');
+                }
+
+            } catch (error) {
+                console.error('Error checking domain:', error);
+                // On error, show not connected
+                checking.classList.add('hidden');
+                notConnected.classList.remove('hidden');
+            }
+        }
+
+        let outlookReaderData = [];
+        let outlookReaderMode = false;
+
+        // Switch between normal temp-email view and the Outlook Reader.
+        // In reader mode the normal inbox is hidden entirely — only the
+        // Outlook inbox (fetched from the combo) is shown.
+        function setReaderMode(on) {
+            outlookReaderMode = !!on;
+            document.getElementById('emailNormalContent').classList.toggle('hidden', outlookReaderMode);
+            document.getElementById('outlookReaderContent').classList.toggle('hidden', !outlookReaderMode);
+            const inboxSection = document.getElementById('inboxSection');
+            if (inboxSection) inboxSection.classList.toggle('hidden', outlookReaderMode);
+            document.getElementById('tabNormal').classList.toggle('active', !outlookReaderMode);
+            document.getElementById('tabReader').classList.toggle('active', outlookReaderMode);
+        }
+
+        // Backward-compatible alias.
+        function toggleOutlookReaderMode() {
+            setReaderMode(!outlookReaderMode);
+        }
+        async function readOutlookInbox() {
+            const combo = document.getElementById('outlookReaderInput').value.trim();
+            if (!combo) return;
+            const btn = document.getElementById('outlookReaderBtn');
+            const errEl = document.getElementById('outlookReaderError');
+            errEl.classList.add('hidden');
+            document.getElementById('outlookReaderOtp').classList.add('hidden');
+            btn.disabled = true;
+            btn.textContent = 'Reading...';
+            const container = document.getElementById('outlookReaderEmails');
+            container.innerHTML = uiSpinner('Membaca inbox Outlook...');
+            document.getElementById('outlookReaderResult').classList.remove('hidden');
+            try {
+                const res = await fetch('/api/outlook/read-inbox', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ combo })
+                });
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.error || 'Failed');
+
+                outlookReaderData = (data.emails || []).slice();
+                // Newest email first.
+                outlookReaderData.sort(compareEmailNewestFirst);
+
+                document.getElementById('outlookReaderEmail').textContent = `${data.email} • ${outlookReaderData.length} email`;
+                renderOutlookList();
+            } catch (err) {
+                container.innerHTML = '';
+                errEl.textContent = err.message || 'Gagal baca inbox';
+                errEl.classList.remove('hidden');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Read Inbox';
+            }
+        }
+
+        function renderOutlookList() {
+            const container = document.getElementById('outlookReaderEmails');
+            container.innerHTML = '';
+            if (!outlookReaderData.length) {
+                container.innerHTML = uiNotice('Tidak ada email.');
+                return;
+            }
+            // Reuse the same clean mail-card + sandboxed-iframe renderer as the inbox.
+            outlookReaderData.forEach((e) => container.appendChild(createEmailElement(e, false)));
+            // Auto-open the newest (first) email so its content shows at the top.
+            const first = container.querySelector('.mail');
+            if (first) toggleMail(first);
+        }
+
+        function extractOutlookOtp() {
+            const otpSection = document.getElementById('outlookReaderOtp');
+            if (!outlookReaderData.length) {
+                showToast(currentLang === 'id' ? 'Belum ada email' : 'No emails yet', 'gray');
+                return;
+            }
+            // Scan newest emails for an OTP-looking code.
+            let code = null;
+            for (const e of outlookReaderData) {
+                const combined = `${e.subject || ''} ${e.body_text || ''}`;
+                const match = combined.match(/\b(\d{4,8})\b/);
+                if (match) { code = match[1]; break; }
+            }
+            if (code) {
+                document.getElementById('outlookReaderOtpValue').textContent = code;
+                otpSection.classList.remove('hidden');
+            } else {
+                otpSection.classList.add('hidden');
+                showToast(currentLang === 'id' ? 'Tidak ada OTP ditemukan' : 'No OTP found', 'gray');
+            }
+        }
+
+        function copyOutlookOtp() {
+            const val = document.getElementById('outlookReaderOtpValue').textContent.trim();
+            if (!val) return;
+            navigator.clipboard.writeText(val)
+                .then(() => showToast(currentLang === 'id' ? 'OTP disalin!' : 'OTP copied!', 'green'))
+                .catch(() => {});
+        }
+    </script>
+    <script>
+        (async function() {
+            try {
+                const res = await fetch('/api/announcements/active');
+                const data = await res.json();
+                if (!data.announcement) return;
+                const ann = data.announcement;
+                const today = new Date().toISOString().slice(0, 10);
+                const dismissKey = 'dismissed_ann_' + ann.id + '_' + today;
+                if (localStorage.getItem(dismissKey)) return;
+                const overlay = document.getElementById('announcementOverlay');
+                const img = document.getElementById('annPopupImg');
+                if (ann.image_url) {
+                    img.src = ann.image_url;
+                    img.classList.remove('hidden');
+                }
+                document.getElementById('annPopupTitle').textContent = ann.title;
+                document.getElementById('annPopupMessage').innerHTML = ann.message || '';
+                overlay.classList.remove('hidden');
+                document.getElementById('closeAnnBtn').onclick = function() {
+                    if (document.getElementById('annDontShowToday').checked) {
+                        localStorage.setItem(dismissKey, '1');
+                    }
+                    overlay.classList.add('hidden');
+                };
+                overlay.onclick = function(e) {
+                    if (e.target === overlay) {
+                        if (document.getElementById('annDontShowToday').checked) {
+                            localStorage.setItem(dismissKey, '1');
+                        }
+                        overlay.classList.add('hidden');
+                    }
+                };
+            } catch (_) {}
+        })();
+    </script>
+<script>
+/* ===== YujaMail -> Supabase (GitHub Pages) ===== */
+/* ISI DUA BARIS INI (Supabase > Project Settings > API) */
+const SUPABASE_URL = 'https://zldljnygxryqmviwysur.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_PCq7QfV6pCILIYXjrLxpUA_ON3NHh21';
+
+async function rpc(fn, args) {
+  const r = await fetch(SUPABASE_URL + '/rest/v1/rpc/' + fn, {
+    method: 'POST',
+    headers: { apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify(args)
+  });
+  if (!r.ok) throw new Error('RPC ' + fn + ' gagal: ' + r.status);
+  const t = await r.text();
+  return t ? JSON.parse(t) : null;
+}
+
+let _shown = new Set(), _loadedFor = '', _createdFor = '', _pollTimer = null;
+
+async function generateRandomUsername() { return generateFallbackUsername(); }
+function connectWebSocket() {}
+function startBuyerInboxPolling() {
+  if (_pollTimer) clearInterval(_pollTimer);
+  _pollTimer = setInterval(() => { if (!document.hidden) loadEmails(); }, 8000);
+}
+async function pollBuyerLatestEmail() { loadEmails(); }
+
+async function loadEmails() {
+  const addr = (currentEmail || '').toLowerCase();
+  if (!addr) return;
+  try {
+    if (_loadedFor !== addr) { _loadedFor = addr; _shown = new Set(); emails = []; showEmptyState(); }
+    if (_createdFor !== addr) { await rpc('create_address', { p_address: addr, p_minutes: 60 }); _createdFor = addr; }
+    const rows = (await rpc('get_inbox', { p_address: addr })) || [];
+    if (addr !== (currentEmail || '').toLowerCase()) return;
+    const first = _shown.size === 0;
+    const fresh = rows.filter(r => !_shown.has(r.id)).reverse();
+    for (const r of fresh) {
+      _shown.add(r.id);
+      addEmailToInbox({ id: r.id, from: r.sender, subject: r.subject, received_at: r.received_at, body_text: null, body_html: null, _lazy: true }, !first);
+    }
+    if (!first && fresh.length) showToast(translations[currentLang]['Email baru masuk!'], 'green');
+    updateEmailCount();
+  } catch (e) { console.error('Error loading emails:', e); }
+}
+
+async function toggleMail(card) {
+  if (!card) return;
+  const willOpen = !card.classList.contains('open');
+  card.classList.toggle('open', willOpen);
+  if (!willOpen) return;
+  card.classList.remove('unread');
+  const c = card.querySelector('.email-content');
+  if (c && !c.dataset.loaded) {
+    c.dataset.loaded = '1';
+    c.innerHTML = '<div class="mail-body-pad"><p class="mail-meta">Memuat…</p></div>';
+    try {
+      const m = card._email;
+      if (m._lazy) {
+        const r = await rpc('get_message', { p_id: m.id, p_address: (currentEmail || '').toLowerCase() });
+        const x = (r && r[0]) || {};
+        m.body_text = x.body_text; m.body_html = x.body_html; m._lazy = false;
+      }
+      c.innerHTML = '';
+      renderMailBody(c, m);
+    } catch (e) {
+      c.dataset.loaded = '';
+      c.innerHTML = '<div class="mail-body-pad"><p class="mail-meta">Gagal memuat isi email</p></div>';
+    }
+  }
+  const f = card.querySelector('.mail-frame');
+  if (f && f._measure) setTimeout(f._measure, 30);
+}
+
+async function checkDomainStatus() {
+  const ok = document.getElementById('domainApproved'), bad = document.getElementById('domainNotConnected'), chk = document.getElementById('domainChecking');
+  document.getElementById('domainStatus').classList.remove('hidden');
+  chk.classList.add('hidden');
+  const good = ((currentEmail || '').split('@')[1] || '').toLowerCase() === DOMAIN;
+  ok.classList.toggle('hidden', !good);
+  bad.classList.toggle('hidden', good);
+  if (good) ok.querySelector('span').textContent = currentLang === 'id' ? 'Domain terhubung' : 'Domain connected';
+}
+
+/* Fitur yang butuh server lama disembunyikan */
+(function () { const t = document.getElementById('tabReader'); if (t) t.style.display = 'none'; })();
+</script>
+
+</body>
+
+</html>
